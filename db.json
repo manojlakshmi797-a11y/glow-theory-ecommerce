@@ -1,0 +1,516 @@
+{
+  "products": [
+    {
+      "name": "Hydrating Face Serum",
+      "category": "Skincare",
+      "price": 500,
+      "stock": 20,
+      "description": "A hydrating serum for soft and glowing skin",
+      "image": "/images/skincare.jpg",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Matte Lipstick",
+      "category": "Makeup",
+      "price": 399,
+      "description": "A smooth matte finish lipstick",
+      "stock": 15
+    },
+    {
+      "id": "3",
+      "name": "Nourishing Hair Oil",
+      "category": "Haircare",
+      "price": 450,
+      "description": "Nourishing oil for healthy hair",
+      "stock": 10
+    },
+    {
+      "id": "4",
+      "name": "Floral Perfume",
+      "category": "Fragrance",
+      "price": 899,
+      "description": "A soft floral fragrance",
+      "stock": 12
+    },
+    {
+      "name": "SunScreen",
+      "category": "skincare",
+      "price": 630,
+      "stock": 0,
+      "description": "sun protection for 5 hours",
+      "image": "",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "name": "Foundation",
+      "category": "Makeup",
+      "price": 299,
+      "description": "natural coverage for 24 hours",
+      "stock": 10
+    },
+    {
+      "id": "7",
+      "name": "Hair Serum",
+      "category": "Haircare",
+      "price": 560,
+      "description": "For thick hair",
+      "stock": 23
+    },
+    {
+      "id": "8",
+      "name": "Perfume",
+      "category": "Fraganace",
+      "description": "Floral sunset",
+      "price": 366,
+      "stock": 14
+    }
+  ],
+  "users": [
+    {
+      "name": "Lakshmi Manoj",
+      "email": "manojlakshmi797@gmail.com",
+      "password": "surprisevisit",
+      "role": "admin",
+      "id": "Y0ERFCnot8A"
+    },
+    {
+      "name": "rahul",
+      "email": "rahul@gmail.com",
+      "password": "1234",
+      "id": "PYOeq4L3fzg",
+      "blocked": false
+    },
+    {
+      "name": "VISHNU VG",
+      "email": "vis@gmail.com",
+      "password": "1234",
+      "id": "FHYbZig7-VU",
+      "blocked": false
+    },
+    {
+      "name": "vishnuvg",
+      "email": "vishnuvg@gmail.com",
+      "password": "12345",
+      "id": "vaWuDWf80NA",
+      "blocked": true
+    }
+  ],
+  "orders": [
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:24:49.216Z",
+      "id": "-Duwe3wOk3Q",
+      "cancelledAt": "2026-11-13T09:46:34.967Z"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:24:52.119Z",
+      "id": "Hb-ac9stF3g"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:24:52.323Z",
+      "id": "QkqhJWhEWlM"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:24:52.535Z",
+      "id": "7RslCN1dC3Q"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:24:52.755Z",
+      "id": "v5-Xmd4UvMY"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:37:21.572Z",
+      "id": "oYx1n-IpVSc"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:37:45.714Z",
+      "id": "eaMHB9jxDO8"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 599,
+      "address": "thoppil",
+      "landmark": "nss",
+      "pinCode": "686671",
+      "deliveryDate": "2026-11-16",
+      "status": "Placed",
+      "createdAt": "2026-11-11T09:43:15.718Z",
+      "id": "oooNlP5I8Q0"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "4",
+          "name": "Floral Perfume",
+          "category": "Fragrance",
+          "price": 899,
+          "description": "A soft floral fragrance",
+          "stock": 12,
+          "image": "/src/assets/Cherry%20Blossom%20Perfume%20Aesthetic.jpg",
+          "quantity": 10
+        }
+      ],
+      "total": 8990,
+      "address": "nss",
+      "landmark": "nss",
+      "pinCode": "686671",
+      "deliveryDate": "2026-11-17",
+      "status": "Placed",
+      "createdAt": "2026-11-12T06:19:21.437Z",
+      "id": "30tOS7S9jNM"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "5",
+          "name": "SunScreen",
+          "category": "skincare",
+          "price": 630,
+          "description": "sun protection for 5 hours",
+          "stock": 8,
+          "quantity": 1,
+          "image": "/src/assets/download%20(3).jpg"
+        }
+      ],
+      "total": 630,
+      "address": "nss",
+      "landmark": "nss",
+      "pinCode": "686671",
+      "city": "kochi",
+      "state": "ernakulam",
+      "deliveryDate": "2026-11-18",
+      "status": "Cancelled",
+      "createdAt": "2026-11-13T07:05:32.619Z",
+      "id": "-S5m98RMaGU",
+      "cancelledAt": "2026-11-13T09:47:26.728Z"
+    },
+    {
+      "userId": "Y0ERFCnot8A",
+      "customerName": "Lakshmi Manoj",
+      "items": [
+        {
+          "id": "1",
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 599,
+          "description": "A hydrating serum for soft and glowing skin",
+          "stock": 20,
+          "image": "/src/assets/skincare%20(3).jpg",
+          "quantity": 9
+        }
+      ],
+      "total": 5391,
+      "address": "gknjlnk",
+      "landmark": "nss",
+      "pinCode": "686671",
+      "city": "kochi",
+      "state": "ernakulam",
+      "deliveryDate": "2026-11-18",
+      "status": "Placed",
+      "createdAt": "2026-11-13T09:49:29.868Z",
+      "id": "kxAM59cF9NA",
+      "cancelledAt": "2026-11-25T10:22:55.180Z"
+    },
+    {
+      "userId": "FHYbZig7-VU",
+      "customerName": "VISHNU VG",
+      "items": [
+        {
+          "id": "3",
+          "name": "Nourishing Hair Oil",
+          "category": "Haircare",
+          "price": 450,
+          "description": "Nourishing oil for healthy hair",
+          "stock": 10,
+          "image": "/src/assets/This%20Weightless%20Hair%20Oil%20Tames%20Frizz%20Instantly%20(1).jpg",
+          "quantity": 1
+        }
+      ],
+      "total": 450,
+      "address": "asdfghjklzxcvbnm",
+      "landmark": "sdfghjkxcvb n",
+      "pinCode": "111111",
+      "city": "zxcvbnsdfgh",
+      "state": "xcvbnsdfghj",
+      "paymentMethod": "cod",
+      "paymentStatus": "Due on delivery",
+      "deliveryDate": "2026-11-30",
+      "status": "Delivered",
+      "createdAt": "2026-11-25T10:28:21.416Z",
+      "id": "UrIYSSG-yzg",
+      "cancelledAt": "2026-11-25T10:28:37.674Z"
+    },
+    {
+      "userId": "FHYbZig7-VU",
+      "customerName": "VISHNU VG",
+      "items": [
+        {
+          "name": "Hydrating Face Serum",
+          "category": "Skincare",
+          "price": 500,
+          "stock": 20,
+          "description": "A hydrating serum for soft and glowing skin",
+          "image": "/src/assets/skincare%20(3).jpg",
+          "id": "1",
+          "quantity": 1
+        }
+      ],
+      "total": 500,
+      "address": "hjkl;",
+      "landmark": "dfghjkl",
+      "pinCode": "123456",
+      "city": "hjkl;",
+      "state": "dfghjkl",
+      "paymentMethod": "cod",
+      "paymentStatus": "Due on delivery",
+      "deliveryDate": "2026-11-30",
+      "status": "Placed",
+      "createdAt": "2026-11-25T11:33:22.785Z",
+      "id": "s8aW6QVwkb8"
+    },
+    {
+      "userId": "FHYbZig7-VU",
+      "customerName": "VISHNU VG",
+      "items": [
+        {
+          "id": "2",
+          "name": "Matte Lipstick",
+          "category": "Makeup",
+          "price": 399,
+          "description": "A smooth matte finish lipstick",
+          "stock": 15,
+          "quantity": 1,
+          "image": "/src/assets/download%20(2).jpg"
+        }
+      ],
+      "total": 399,
+      "address": "dfghjkl;'",
+      "landmark": "fghjkl;",
+      "pinCode": "123456",
+      "city": "zxcvbnsdfgh",
+      "state": "xcvbnsdfghj",
+      "paymentMethod": "cod",
+      "paymentStatus": "Due on delivery",
+      "deliveryDate": "2026-11-30",
+      "status": "Placed",
+      "createdAt": "2026-11-25T11:42:35.220Z",
+      "id": "RUWsVH0oxgM"
+    },
+    {
+      "userId": "FHYbZig7-VU",
+      "customerName": "VISHNU VG",
+      "items": [
+        {
+          "name": "bodylotion",
+          "category": "skincare",
+          "price": 200,
+          "stock": 4,
+          "description": "",
+          "image": "",
+          "id": "mPIFtNWem0U",
+          "quantity": 1
+        }
+      ],
+      "total": 200,
+      "address": "tyuiop",
+      "landmark": "sdfghjkxcvb n",
+      "pinCode": "123456",
+      "city": "zxcvbnsdfgh",
+      "state": "xcvbnsdfghj",
+      "paymentMethod": "cod",
+      "paymentStatus": "Due on delivery",
+      "deliveryDate": "2026-12-07",
+      "status": "Placed",
+      "createdAt": "2026-12-02T13:45:51.814Z",
+      "id": "U7XmL5S4KH4"
+    },
+    {
+      "userId": "FHYbZig7-VU",
+      "customerName": "VISHNU VG",
+      "items": [
+        {
+          "name": "bodylotion",
+          "category": "skincare",
+          "price": 200,
+          "stock": 4,
+          "description": "",
+          "image": "",
+          "id": "mPIFtNWem0U",
+          "quantity": 13
+        }
+      ],
+      "total": 2600,
+      "address": "tyuiop",
+      "landmark": "sdfghjkxcvb n",
+      "pinCode": "123456",
+      "city": "zxcvbnsdfgh",
+      "state": "xcvbnsdfghj",
+      "paymentMethod": "cod",
+      "paymentStatus": "Due on delivery",
+      "deliveryDate": "2026-12-07",
+      "status": "Cancelled",
+      "createdAt": "2026-12-02T13:47:58.322Z",
+      "id": "uM3Gl76Xlps",
+      "cancelledAt": "2026-12-02T13:57:26.041Z"
+    },
+    {
+      "userId": "PYOeq4L3fzg",
+      "customerName": "rahul",
+      "items": [
+        {
+          "name": "bodylotion",
+          "category": "skincare",
+          "price": 200,
+          "stock": 4,
+          "description": "",
+          "image": "",
+          "id": "mPIFtNWem0U",
+          "quantity": 1
+        }
+      ],
+      "total": 200,
+      "address": "tyuiop",
+      "landmark": "cvbn",
+      "pinCode": "123456",
+      "city": "zxcvbnsdfgh",
+      "state": "xcvbnsdfghj",
+      "paymentMethod": "cod",
+      "paymentStatus": "Due on delivery",
+      "deliveryDate": "2026-12-08",
+      "status": "Placed",
+      "createdAt": "2026-12-03T03:59:40.793Z",
+      "id": "wWLww3q1mLE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
